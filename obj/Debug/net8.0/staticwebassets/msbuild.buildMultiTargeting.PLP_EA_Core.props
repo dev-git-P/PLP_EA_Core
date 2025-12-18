@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\PLP_EA_Core.props" />
+</Project>
